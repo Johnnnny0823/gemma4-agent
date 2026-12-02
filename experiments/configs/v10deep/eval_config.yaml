@@ -1,0 +1,11 @@
+# Per-task budgets for Stage 1 inference (see reference/HARNESS_README.md §7.1).
+# The scorer reads only these four keys; an omitted key means NO limit.
+# Tasks run sequentially and >12 h errors the whole submission, so
+# max_time_minutes must keep the worst case in budget: run scripts/estimate_budget.py.
+# timeout_seconds only caps a single run_command in the agent sandbox;
+# Phase 2 grading pytest is fixed at 300 s on the scorer.
+evaluation:
+  timeout_seconds: 180
+  max_tool_calls: 40
+  max_time_minutes: 12   # v10deep local-only experiment (not submittable: worst case > 12 h)
+  max_turns: 80

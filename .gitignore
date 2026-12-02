@@ -1,0 +1,19 @@
+# Competition data: rule 2.4.b forbids sharing with non-participants
+data/
+reference/
+build/
+extra_wheels/
+dist/
+# Per-task outputs that quote competition problem statements
+experiments/gold_check.jsonl
+experiments/failures_v6_40.md
+experiments/failure_analysis_v6_40.md
+# Local / secrets
+.claude/
+.kaggle/
+*.env
+.env*
+kaggle.json
+credentials*.json
+__pycache__/
+*.pyc
